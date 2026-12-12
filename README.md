@@ -12,15 +12,21 @@
 
 ## Skill directory
 
-2 published skills. Choose a skill below for its requirements, installation instructions, and examples.
+3 published skills. Choose a skill below for its requirements, installation instructions, and examples.
 
 | Category | Published skills |
 | --- | ---: |
 | ASO | 0 |
 | User acquisition | 0 |
-| App marketing | 0 |
+| [App marketing](#app-marketing) | 1 |
 | [Design & creative](#design--creative) | 1 |
 | [Development](#development) | 1 |
+
+### App marketing
+
+| Skill | What it helps you do |
+| --- | --- |
+| [Create a short product demo](skills/product-clip/README.md) | Show a feature or teach someone where to click with a short clip from a Mac app, website or screen recording\. |
 
 ### Design & creative
 
@@ -56,7 +62,9 @@ These describe the collection’s scope. The directory above shows what is avail
 
 ## Installation
 
-Install through the [skills.sh CLI](https://skills.sh/docs/cli), our default installation method. With Node.js and npm installed, run:
+Install through the [skills.sh CLI](https://skills.sh/docs/cli), our default installation method. You need Node.js, npm, and internet access.
+
+Run the following command.
 
 ```sh
 npx skills add Geeklab-Ltd/skills
