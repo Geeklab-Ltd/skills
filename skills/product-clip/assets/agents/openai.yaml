@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Clip"
+  short_description: "Capture short feature demos and click tutorials"
+  default_prompt: "Use $product-clip to show how to open the filters in a five-second MP4, animated WebP and GIF."

@@ -12,6 +12,12 @@
       "name": "Connect your iOS app to Audiencelab",
       "description": "Install, review, or repair Audiencelab tracking for app opens, purchases, RevenueCat, and existing ads, with optional guidance for custom events and user properties.",
       "category": "Development"
+    },
+    {
+      "slug": "product-clip",
+      "name": "Create a short product demo",
+      "description": "Show a feature or teach someone where to click with a short clip from a Mac app, website or screen recording.",
+      "category": "App marketing"
     }
   ]
 }
