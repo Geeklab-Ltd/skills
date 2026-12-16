@@ -1,0 +1,23 @@
+[App name] — version [version], build [build]
+
+1. Device recording
+[Attachment filename or reviewer-accessible link]. Recorded on [physical device model] running [OS version]. [Timestamps for launch, main result, and applicable account, reporting, blocking, or paid flows.]
+
+2. Purpose and audience
+[Who uses this app? What problem do they have? What can they accomplish with it?]
+
+3. Setup and main features
+[State what is needed on first launch. Identify the primary demo role in the sign-in fields. Include additional review-only logins in private Notes if required. Identify sample files by name and location.]
+1. [First action from launch.]
+2. [Next action using the control's on-screen label.]
+3. [Action that completes the task.] You should see [visible result].
+[Add short paths for other main features or roles. Specify any required purchase access, permissions, or sample data.]
+
+4. External services
+[Provider — what it supplies and where the reviewer sees its effect. Repeat for each core provider, or describe verified on-device operation.]
+
+5. Regional behavior
+[Describe feature or content differences by region and the review path for each. If verified, state that features and content are consistent across all offered regions.]
+
+6. Authorizations and third-party rights
+[Identify the regulated service or protected material and the applicable authorization. Name the supporting attachment or reviewer-accessible link. If neither applies, state this briefly.]
