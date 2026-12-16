@@ -12,7 +12,7 @@
 
 ## Skill directory
 
-3 published skills. Choose a skill below for its requirements, installation instructions, and examples.
+4 published skills. Choose a skill below for its requirements, installation instructions, and examples.
 
 | Category | Published skills |
 | --- | ---: |
@@ -20,7 +20,7 @@
 | User acquisition | 0 |
 | [App marketing](#app-marketing) | 1 |
 | [Design & creative](#design--creative) | 1 |
-| [Development](#development) | 1 |
+| [Development](#development) | 2 |
 
 ### App marketing
 
@@ -39,6 +39,7 @@
 | Skill | What it helps you do |
 | --- | --- |
 | [Connect your iOS app to Audiencelab](skills/integrate-audiencelab-ios/README.md) | Install, review, or repair Audiencelab tracking for app opens, purchases, RevenueCat, and existing ads, with optional guidance for custom events and user properties\. |
+| [Prepare your first iOS App Store submission](skills/ios-first-submission/README.md) | Draft App Review Notes, plan a device recording, and check what’s missing before your first iOS submission or a reply to Apple under Guideline 2\.1\. |
 
 ---
 
