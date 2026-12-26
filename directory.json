@@ -24,6 +24,12 @@
       "name": "Create a short product demo",
       "description": "Show a feature or teach someone where to click with a short clip from a Mac app, website or screen recording.",
       "category": "App marketing"
+    },
+    {
+      "slug": "tiktok-subtitles",
+      "name": "TikTok Subtitles",
+      "description": "Add word highlights, animated single words or a fixed tagline to a video and keep the text inside the centered 4:5 crop of a portrait clip.",
+      "category": "Design & creative"
     }
   ]
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Subtitles"
+  short_description: "Add word highlights or pop captions inside a centered safe area"
+  default_prompt: "Use $tiktok-subtitles to caption this video and keep the text inside its centered 4:5 safe area."
